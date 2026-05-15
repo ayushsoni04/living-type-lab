@@ -1,0 +1,48 @@
+{
+  "mood": "industrial",
+  "axes": {
+    "weight": 0.72,
+    "width": 0.92,
+    "contrast": 0.88,
+    "slant": 0.02,
+    "noise": 0.06,
+    "distortion": 0.14,
+    "tension": 0.72,
+    "organicFlow": 0.18,
+    "pulse": 0.22,
+    "edgeSharpness": 0.9,
+    "compression": 0.58,
+    "chaos": 0.05,
+    "gravity": 0.12,
+    "elasticity": 0.28,
+    "melt": 0,
+    "wave": 0.08,
+    "pixelDrift": 0.04,
+    "fragmentation": 0
+  },
+  "behaviors": {
+    "breathing": true,
+    "neuralPulse": true,
+    "liquidDistortion": true,
+    "magneticCursor": true,
+    "velocityWarp": true,
+    "noiseInjection": true,
+    "gravitySim": false,
+    "organicMutation": false,
+    "fragmentationFx": false,
+    "reactiveAudio": false,
+    "windPhysics": true,
+    "hoverInstability": true,
+    "timeDecay": false,
+    "digitalCorruption": false,
+    "cellularGrowth": false
+  },
+  "postFx": {
+    "glow": 0.22,
+    "chromaticAberration": 0.05,
+    "scanlines": 0.35,
+    "motionBlur": 0,
+    "vignette": 0.4
+  },
+  "letterSpacing": 24
+}
